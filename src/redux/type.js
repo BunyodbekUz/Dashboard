@@ -1,0 +1,2 @@
+export const ADD_REMOVE_TRASH = "ADD_REMOVE_TRASH";
+export const ADD_EDIT_TASK = "ADD_EDIT_TASK";
